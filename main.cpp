@@ -170,10 +170,12 @@ int main() {
     cin >> a;
     cout << "Please enter 2nd number: ";
     cin >> b;
-    if (a%b == 0) {
-        cout << "The number " << a << " is divisible by number " << b << endl;
+    if (a > b && a%b == 0 ) {
+        cout << "The numbers are divisible";
+    }   else if (a > b && a%b != 0) {
+        cout << "The numbers are not divisible and the REMAINDER is " << (a%b);
     } else {
-        cout << "The number " << a << " is not divisible by number " << b << " and the REMAINDER is " << (a%b) << endl;
+        cout << "The numbers are not divisible";
     }
 
     return 0;
